@@ -2,9 +2,11 @@
 
 ### M.Sc. Sustainable Electronics and Photonics | TU Dresden, Germany
 
-I'm an Electrical and Electronic Engineering graduate with a research background in photonics and metamaterial absorbers. I'm currently pursuing my master's degree at TU Dresden, where I'm developing my knowledge of electronics, photonics, and semiconductor technology.
+I'm an Electrical and Electronic Engineering graduate focused on **semiconductor processing and fabrication**. I'm currently pursuing my master's at TU Dresden, where I'm building my knowledge of semiconductor devices, electronic materials, thin-film processing, and materials characterization.
 
-My goal is to combine my engineering background, research experience, and computational skills to solve practical problems in the semiconductor industry.
+My research background is in photonics and electromagnetic simulation, including published work on high-efficiency metamaterial absorbers. I want to bring this physics and simulation experience to **process engineering, device fabrication, and manufacturing data analytics** in the semiconductor industry.
+
+🔍 Currently looking for a **Werkstudent position in Dresden** in the semiconductor industry.
 
 ## 🔬 Research & Experience
 
