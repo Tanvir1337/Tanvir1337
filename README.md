@@ -12,10 +12,10 @@ My research background is in photonics and electromagnetic simulation. I publish
  
 🔍 Currently, I am looking for a **Werkstudent position in Dresden** in the semiconductor industry (available up to 20 h/week), in process engineering, fabrication, or characterization.
 
-## 🔬 Research & Experience
+## 🔬 Research Experience
 
-- **Research Publication:** [Ultra-Broadband, Polarization-insensitive, High-Efficiency Metamaterial Absorber for Solar Harvesting and Solar Sailing with Thermal Analysis](https://www.sciencedirect.com/science/article/pii/S2352484726000818) — published in *Energy Reports*.
-- **Bachelor's Project:** Power Quality Improvement using Fuzzy-PI Controlled D-STATCOM.
+- **Research Publication (Photonics):** [Ultra-Broadband, Polarization-insensitive, High-Efficiency Metamaterial Absorber for Solar Harvesting and Solar Sailing with Thermal Analysis](https://www.sciencedirect.com/science/article/pii/S2352484726000818) — published in *Energy Reports*.
+- **Relevant Theoretical Knowledge:** Fourier Optics, Light Propagation in Linear Isotropic and Anisotropic Dielectrics, Properties of Birefringent Materials, Optical Manipulation, Laser Physics, and Waveguide Theories.
 
 
 ## ⚡ Technical Interests
@@ -39,10 +39,10 @@ My research background is in photonics and electromagnetic simulation. I publish
 
 | Project | Description |
 |---|---|
+| Semiconductor Data Analysis | [Add future projects using real or appropriately sourced datasets.] |
+| Python for Engineering | [Add notebooks as you complete them.] |
 | Metamaterial Absorber Research | Research project involving optical absorption and thermal analysis. |
 | Bachelor's Project | [Add your project description and repository link.] |
-| Python for Engineering | [Add notebooks as you complete them.] |
-| Semiconductor Data Analysis | [Add future projects using real or appropriately sourced datasets.] |
 
 ## 🎯 Current Goal
 
