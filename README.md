@@ -9,6 +9,8 @@ I am an Electrical and Electronic Engineering graduate, now pursuing an M.Sc. in
 I'm building my knowledge of semiconductor devices, thin-film processing, and materials characterization, and I'm interested in how process engineering and manufacturing data can improve device performance and yield.
  
 My research background is in photonics and electromagnetic simulation. I published a high-efficiency metamaterial absorber design in Energy Reports (Elsevier). This work gave me hands-on experience modeling how materials and nanostructures interact with light, using COMSOL Multiphysics and CST Microwave Studio.
+
+Language Skills: English (C1 Level), German (A1, learning)
  
 🔍 Currently, I am looking for a **Werkstudent position in Dresden** in the semiconductor industry (available up to 20 h/week), in process engineering, fabrication, or characterization.
 
