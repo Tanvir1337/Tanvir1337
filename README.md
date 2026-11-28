@@ -14,7 +14,6 @@ My research background is in photonics and electromagnetic simulation. I publish
 
 ## 🔬 Research & Experience
 
-- **Metamaterial Absorbers:** Research on broadband, polarization-insensitive metamaterial absorbers for solar harvesting and solar sailing.
 - **Research Publication:** [Ultra-Broadband, Polarization-insensitive, High-Efficiency Metamaterial Absorber for Solar Harvesting and Solar Sailing with Thermal Analysis](https://www.sciencedirect.com/science/article/pii/S2352484726000818) — published in *Energy Reports*.
 - **Bachelor's Project:** Power Quality Improvement using Fuzzy-PI Controlled D-STATCOM.
 
