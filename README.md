@@ -4,7 +4,7 @@
 
 
 
-I am an Electrical and Electronic Engineering graduate, now pursuing an M.Sc. in Sustainable Electronics and Photonics at TU Dresden, with a focus on semiconductor processing and fabrication.
+I am an Electrical and Electronic Engineering graduate, now pursuing an M.Sc. in Sustainable Electronics and Photonics at TU Dresden, with a focus on semiconductor technology, organic semiconductors, and nanoelectronics.
  
 I'm building my knowledge of semiconductor devices, thin-film processing, and materials characterization, and I'm interested in how process engineering and manufacturing data can improve device performance and yield.
  
