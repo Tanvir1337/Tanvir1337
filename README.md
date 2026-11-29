@@ -14,19 +14,18 @@ Language Skills: English (C1 Level), German (A1, learning)
  
 🔍 Currently, I am looking for a **Werkstudent position in Dresden** in the semiconductor industry (available up to 20 h/week), in process engineering, fabrication, or characterization.
 
-## 🔬 Previous Research Experience
+## 🔬 Research Experience
 
 - **Research Publication (Photonics):** [Ultra-Broadband, Polarization-insensitive, High-Efficiency Metamaterial Absorber for Solar Harvesting and Solar Sailing with Thermal Analysis](https://www.sciencedirect.com/science/article/pii/S2352484726000818) — published in *Energy Reports*.
 - **Relevant Theoretical Knowledge:** Fourier Optics, Light Propagation in Linear Isotropic and Anisotropic Dielectrics, Properties of Birefringent Materials, Optical Manipulation, Laser Physics, and Waveguide Theories.
 
 
-## ⚡ Technical Interests
+## ⚡ Current Areas of Interest
 
-- Semiconductor devices and nanoelectronics
-- Electronics and photonics
-- Semiconductor device characterization
-- Scientific computing and engineering data analysis
-- Materials and device physics
+- Semiconductor processing and fabrication
+- Thin-film processing and materials characterization
+- Process engineering and device performance optimization
+- Manufacturing data analytics with Python
 
 ## 💻 Technical Skills
 
