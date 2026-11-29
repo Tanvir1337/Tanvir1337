@@ -17,7 +17,7 @@ Language Skills: English (C1 Level), German (A1, learning)
 ## 🔬 Research Experience
 
 - **Research Publication (Photonics):** [Ultra-Broadband, Polarization-insensitive, High-Efficiency Metamaterial Absorber for Solar Harvesting and Solar Sailing with Thermal Analysis](https://www.sciencedirect.com/science/article/pii/S2352484726000818) — published in *Energy Reports*.
-- **Relevant Theoretical Knowledge:** Fourier Optics, Light Propagation in Linear Isotropic and Anisotropic Dielectrics, Properties of Birefringent Materials, Optical Manipulation, Laser Physics, and Waveguide Theories.
+- **Relevant Theoretical Knowledge Acquired:** Fourier Optics, Light Propagation in Linear Isotropic and Anisotropic Dielectrics, Properties of Birefringent Materials, Optical Manipulation, Laser Physics, and Waveguide Theories.
 
 
 ## ⚡ Current Areas of Interest
